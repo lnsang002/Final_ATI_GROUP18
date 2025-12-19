@@ -1,4 +1,4 @@
-# 👁️ Multi-label Eye Disease Classification using Deep Learning
+# Multi-label Eye Disease Classification using Deep Learning
 
 ## 1. Project Overview
 
@@ -83,8 +83,8 @@ predicted_label = (probability > threshold)
 
 In medical screening:
 
-- **Missing a disease** = high risk ❌
-- **False positive** = acceptable (can be reviewed by doctors) ✅
+- **Missing a disease** = high risk
+- **False positive** = acceptable (can be reviewed by doctors)
 
 Therefore, this project intentionally **lowers the threshold to 0.3** to maximize recall.
 
@@ -113,8 +113,8 @@ Therefore, this project intentionally **lowers the threshold to 0.3** to maximiz
 
 ### 6.2 Interpretation
 
-- ✅ **High recall** for critical diseases (Cataract, Myopia)
-- ⚠️ **Poor performance** on O (Other) due to:
+- **High recall** for critical diseases (Cataract, Myopia)
+- **Poor performance** on O (Other) due to:
   - Severe data imbalance
   - Heterogeneous visual patterns
 
@@ -132,8 +132,8 @@ PR-AUC is especially important for imbalanced datasets.
 | **Myopia (M)** | 0.9315 |
 | **Other (O)** | 0.1407 |
 
-- **High PR-AUC** → model ranks positives well ✅
-- **Low PR-AUC** → model struggles even before thresholding ⚠️
+- **High PR-AUC** → model ranks positives well
+- **Low PR-AUC** → model struggles even before thresholding
 
 ---
 
@@ -164,7 +164,7 @@ The project includes **3 visual case studies**:
 
 ## 9. Before vs After Threshold – Is It Valid?
 
-**YES**, this is fully acceptable and common practice ✅
+**YES**, this is fully acceptable and common practice
 
 - Training is unchanged
 - Only the decision rule is adjusted
@@ -236,14 +236,14 @@ The project includes **3 visual case studies**:
 
 ## 12. Final Note
 
-> ⚠️ **Important:** This project is **not designed to replace medical professionals**. It serves as a decision-support and screening tool, helping prioritize high-risk cases for further examination.
+> **Important:** This project is **not designed to replace medical professionals**. It serves as a decision-support and screening tool, helping prioritize high-risk cases for further examination.
 
 ---
 
-## 📚 Resources
+## Resources
 
-- 📊 **Presentation Slides:** [Canva Design](https://www.canva.com/design/DAG71Uei8r0/EP6__C0CFLFHaonM6nIQdw/edit)
-- 🎥 **Video Demo:** [YouTube](https://youtu.be/G6Ro908xtn4)
+- **Presentation Slides:** [Canva Design](https://www.canva.com/design/DAG71Uei8r0/EP6__C0CFLFHaonM6nIQdw/edit)
+- **Video Demo:** [YouTube](https://youtu.be/G6Ro908xtn4)
 
 ---
 
